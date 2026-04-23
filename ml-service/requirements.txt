@@ -1,0 +1,10 @@
+scikit-learn>=1.4.0
+firebase-admin>=6.5.0
+pandas>=2.2.0
+numpy>=1.26.0
+joblib>=1.4.0
+
+# Real-time system power server
+psutil>=5.9.0
+websockets>=12.0
+wmi>=1.5.1        ; sys_platform == "win32"
